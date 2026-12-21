@@ -1,13 +1,3 @@
-- 👋 Hi, I’m @mbartolas7 
-- 👀 I’m interested in making apps and web sites and I love learning new things! 
-- 📚 I'm a student at the Polytechnic Faculty of Mons. 
-
-Check my portfolio for more informations about me!
-portfolio.mathias-bartolas.com
-
-
-
-
 ### Hi, I'm Mathias Bartolas
 
 MSc student in **Computer Science & Management Engineering** at FPMs (UMONS), specializing in **AI & Decision Aid**.  
@@ -31,4 +21,6 @@ I build software end-to-end - from Figma mockups to production web/mobile apps a
 
 ---
 
-[Portfolio](https://portfolio.mathias-bartolas.com) · [LinkedIn](https://linkedin.com/in/mathias-bartolas) · [Email](mailto:dev@mathias-bartolas.com)
+[![Portfolio](https://custom-icon-badges.demolab.com/badge/Portfolio-1F2328?style=for-the-badge&logo=globe&logoColor=white)](https://portfolio.mathias-bartolas.com)
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mathias-bartolas)
+[![Email](https://custom-icon-badges.demolab.com/badge/dev@mathias--bartolas.com-1F2328?style=for-the-badge&logo=mail&logoColor=white)](mailto:dev@mathias-bartolas.com)
