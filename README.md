@@ -1,9 +1,11 @@
 ### Hi, I'm Mathias Bartolas
 
+[![Status](https://img.shields.io/badge/Open_to_Internships-Aug_%E2%80%93_Oct_2027-238636?style=flat-square)](mailto:dev@mathias-bartolas.com)  
+
 MSc student in **Computer Science & Management Engineering** at FPMs (UMONS), specializing in **AI & Decision Aid**.  
 I build software end-to-end - from Figma mockups to production web/mobile apps and real-time computer vision pipelines.
 
-> **Open to Software / AI Engineering internships (Aug – Oct 2027)** - Full-Stack, Computer Vision, AI integration, and connected architectures (IoT).
+Looking for a **Software / AI Engineering** role — Full-Stack, Computer Vision, AI integration, and connected architectures (IoT).
 
 ---
 
